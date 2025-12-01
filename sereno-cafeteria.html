@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sereno Cafeteria</title>
+<style>
+/* Sereno Cafeteria – Estilo Atualizado */
+:root {
+  --marrom-escuro: #4A2C1A;
+  --marrom-claro: #C49A6A;
+  --bege-fundo: #F5EDE3;
+  --bege-claro: #F8F3EB;
+  --branco: #FFFFFF;
+  --preto: #000000;
+  --fonte-titulo: 'Playfair Display', serif;
+  --fonte-texto: 'Poppins', sans-serif;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bege-fundo);
+  font-family: var(--fonte-texto);
+  color: var(--preto);
+  line-height: 1.5;
+}
+/* Cabeçalho */
+.site-header {
+  background: var(--marrom-escuro);
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--branco);
+}
+.site-header h1 {
+  font-family: var(--fonte-titulo);
+  font-size: 2.5rem;
+  margin: 0;
+}
+.navbar a {
+  color: var(--branco);
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+}
+.navbar a:hover {
+  color: var(--marrom-claro);
+}
+/* Hero */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px;
+  background: var(--bege-claro);
+}
+.hero-card {
+  max-width: 700px;
+  background: var(--branco);
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+.hero-card h2 {
+  font-family: var(--fonte-titulo);
+  font-size: 2.3rem;
+  color: var(--marrom-escuro);
+}
+.hero-card p {
+  color: #444;
+  font-size: 1.1rem;
+}
+/* Cardápio */
+.menu-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+.menu-title {
+  background: var(--marrom-escuro);
+  color: var(--branco);
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-family: var(--fonte-titulo);
+  font-size: 1.6rem;
+  display: inline-block;
+  margin-bottom: 25px;
+}
+.menu-grid {
+  max-width: 700px;
+  background: var(--bege-claro);
+  border: 2px solid var(--marrom-escuro);
+  border-radius: 12px;
+  padding: 30px;
+  margin: auto;
+}
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0;
+  font-size: 1rem;
+}
+.menu-item span:first-child {
+  font-weight: 500;
+}
+/* Sobre */
+.about {
+  padding: 60px 20px;
+  background: var(--branco);
+  text-align: center;
+}
+.about h2 {
+  font-family: var(--fonte-titulo);
+  color: var(--marrom-escuro);
+  font-size: 2rem;
+}
+.about p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 1.1rem;
+  color: #444;
+}
+/* Rodapé */
+.site-footer {
+  background: var(--marrom-escuro);
+  color: var(--branco);
+  padding: 30px;
+  text-align: center;
+  margin-top: 60px;
+  font-size: .95rem;
+}
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Sereno Cafeteria</h1>
+    <nav class="navbar">
+      <a href="#inicio">Início</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#sobre">Sobre Nós</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="hero-card">
+      <h2>Bem-vindo à Sereno Cafeteria</h2>
+      <p>Um ambiente de paz, aconchego e sabor. Feito com carinho para você.</p>
+    </div>
+  </section>
+
+  <section class="menu-section" id="cardapio">
+    <h3 class="menu-title">Cafés e Bebidas Quentes</h3>
+    <div class="menu-grid">
+      <div class="menu-item"><span>Café Passado 100ml</span><span>R$ 5,00</span></div>
+      <div class="menu-item"><span>Café Expresso</span><span>R$ 7,00</span></div>
+      <div class="menu-item"><span>Mocha Chocolate</span><span>R$ 13,50</span></div>
+      <div class="menu-item"><span>Cappuccino</span><span>R$ 13,50</span></div>
+      <div class="menu-item"><span>Chocolate Quente</span><span>R$ 18,00</span></div>
+      <div class="menu-item"><span>Café Americano 150ml</span><span>R$ 8,50</span></div>
+      <div class="menu-item"><span>Café Gelado 100ml</span><span>R$ 7,00</span></div>
+    </div>
+
+    <br><br>
+
+    <h3 class="menu-title">Bebidas Geladas</h3>
+    <div class="menu-grid">
+      <div class="menu-item"><span>Chá Gelado</span><span>R$ 7,00</span></div>
+      <div class="menu-item"><span>Sucos 300ml</span><span>R$ 8,00</span></div>
+      <div class="menu-item"><span>Vitamina</span><span>R$ 9,50</span></div>
+      <div class="menu-item"><span>Água Mineral</span><span>R$ 3,00</span></div>
+    </div>
+
+    <br><br>
+
+    <h3 class="menu-title">Lanches</h3>
+    <div class="menu-grid">
+      <div class="menu-item"><span>Tapioca Carne de Sol</span><span>R$ 25,00</span></div>
+      <div class="menu-item"><span>Tapioca Frango</span><span>R$ 19,00</span></div>
+      <div class="menu-item"><span>Tapioca Queijo e Manteiga</span><span>R$ 12,00</span></div>
+      <div class="menu-item"><span>Cuscuz Ovo e Manteiga</span><span>R$ 8,00</span></div>
+      <div class="menu-item"><span>Baguete</span><span>R$ 9,00</span></div>
+      <div class="menu-item"><span>Pão de Queijo (6un) </span><span>R$ 9,00</span></div>
+      <div class="menu-item"><span>Empada</span><span>R$ 5,00</span></div>
+      <div class="menu-item"><span>Coxinha</span><span>R$ 5,00</span></div>
+      <div class="menu-item"><span>Brownie (fatia)</span><span>R$ 10,00</span></div>
+      <div class="menu-item"><span>Bolo (fatia)</span><span>R$ 4,00</span></div>
+      <div class="menu-item"><span>Torta</span><span>R$ 8,00</span></div>
+      <div class="menu-item"><span>Sanduíche Natural</span><span>R$ 7,00</span></div>
+    </div>
+  </section>
+
+  <section class="about" id="sobre">
+    <h2>Sobre Nós</h2>
+    <p>A Sereno Cafeteria nasceu para oferecer uma experiência única de tranquilidade e sabor. Nosso ambiente aconchegante, equipe dedicada e produtos selecionados fazem da Sereno um lugar especial para você.</p>
+  </section>
+
+  <footer class="site-footer">
+    © 2025 Sereno Cafeteria — Todos os direitos reservados.
+  </footer>
+</body>
+</html>
